@@ -2,8 +2,6 @@
 
 An interactive **Retail Sales & Profitability Overview Dashboard** built in Microsoft Excel to track revenue, profit margins, discounting impact, and YoY/MoM growth trends across categories, regions, segments, and shipping modes.
 
-![Retail Sales Performance Dashboard](./dashboard-preview.png)
-
 ## Executive Highlights (Sample Filtered View)
 * **Top-Line & Margin:** **$2,297,354** in sales and **$286,347** in profit (**12.5%** profit ratio) across **9,994** orders, **793** customers, and **183** manufacturers.
 * **Category & Margin Trade-Off:** **Technology** leads profit (**$145,429**) with lower discounting, whereas **Furniture** generates significantly lower profit (**$18,444**) despite high discounting (**15.6%** overall discount rate).
